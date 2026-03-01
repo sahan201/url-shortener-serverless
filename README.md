@@ -41,18 +41,18 @@ Internet Gateway
 
 ## AWS Services Used
 
-1. Lambda | Serverless compute — runs the API logic 
-2. API Gateway | HTTP endpoint — routes requests to Lambda 
-3. DynamoDB | NoSQL database — stores short URLs for fast lookups 
-4. RDS PostgreSQL | SQL database — stores analytics and click counts 
-5. VPC | Private network — isolates all resources 
-6. Private Subnets | Lambda and RDS run here, no direct internet access 
-7. Public Subnets | NAT Gateway lives here 
-8. NAT Gateway | Allows Lambda outbound internet access 
+1. Lambda               | Serverless compute — runs the API logic 
+2. API Gateway          | HTTP endpoint — routes requests to Lambda 
+3. DynamoDB             | NoSQL database — stores short URLs for fast lookups 
+4. RDS PostgreSQL       | SQL database — stores analytics and click counts 
+5. VPC                  | Private network — isolates all resources 
+6. Private Subnets      | Lambda and RDS run here, no direct internet access 
+7. Public Subnets       | NAT Gateway lives here 
+8. NAT Gateway          | Allows Lambda outbound internet access 
 9. VPC Gateway Endpoint | Private tunnel from Lambda to DynamoDB 
-10. Security Groups | Firewall — rds-sg only accepts traffic from lambda-sg 
-11. IAM Roles | Least-privilege access for Lambda to DynamoDB 
-12. CloudWatch | Logs and monitoring for Lambda executions
+10. Security Groups     | Firewall — rds-sg only accepts traffic from lambda-sg 
+11. IAM Roles           | Least-privilege access for Lambda to DynamoDB 
+12. CloudWatch          | Logs and monitoring for Lambda executions
 
 ## API Reference
 
